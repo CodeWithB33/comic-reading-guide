@@ -116,14 +116,14 @@ h2 {
     url("img/titans.jfif");
 }
 
-/* Tablet Screens (under 768px): 2 columns */
+/* tablet screens */
 @media (max-width: 768px) {
   .character-grid {
     grid-template-columns: repeat(2, 210px);
   }
 }
 
-/* Mobile Phones (under 500px): 1 centered column */
+/* mobile Phones */
 @media (max-width: 500px) {
   .title {
     padding: 2rem 1rem;
@@ -139,6 +139,19 @@ h2 {
     padding-bottom: 2rem;
   }
 }
+/* removes hover effects */
+@media (hover: none) {
+  .card:hover {
+    transform: none;
+  }
+
+  .info-btn:hover {
+    background-color: #facc15;
+    transform: none;
+    box-shadow: 3px 3px 0px #000000;
+  }
+}
+
 
 .popup {
   display: none;

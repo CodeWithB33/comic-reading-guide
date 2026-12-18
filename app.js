@@ -21,9 +21,9 @@ const guides = {
     title: "The Teen Titans",
     text: [
       "The New Teen Titans Vol. 1",
-      " The New Teen Titans Vol. 2",
+      "The New Teen Titans Vol. 2",
       "The New Teen Titans: The Judas Contract",
-      " The New Teen Titans: The Terror of Trigon",
+      "The New Teen Titans: The Terror of Trigon",
     ],
   },
 };
